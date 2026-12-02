@@ -24,33 +24,34 @@
     "typecheck": "nuxt typecheck"
   },
   "dependencies": {
-    "@lucide/vue": "^1.43.0",
-    "@nuxtjs/color-mode": "^4.0.1",
-    "@tailwindcss/vite": "^4.3.3",
+    "@lucide/vue": "^1.85.0",
+    "@nuxtjs/color-mode": "^4.1.0",
+    "@tailwindcss/vite": "^4.3.5",
     "@types/md5": "^2.3.6",
-    "@vueuse/core": "^14.4.0",
+    "@vueuse/core": "^15.1.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "md5": "^2.3.0",
-    "nuxt": "^4.5.2",
-    "qr": "^0.6.0",
-    "reka-ui": "^2.10.4",
-    "shadcn-nuxt": "^2.8.2",
-    "shadcn-vue": "^2.8.2",
-    "tailwind-merge": "^3.6.0",
-    "tailwindcss": "^4.3.3",
+    "nuxt": "^4.7.1",
+    "qr": "^0.7.2",
+    "reka-ui": "^2.12.0",
+    "shadcn-nuxt": "^2.9.0",
+    "shadcn-vue": "^2.9.0",
+    "tailwind-merge": "^3.7.2",
+    "tailwindcss": "^4.3.5",
     "tw-animate-css": "^1.4.0",
-    "uuid": "^14.0.2",
-    "vue": "^3.5.41",
-    "vue-router": "^5.2.0",
+    "uuid": "^14.0.3",
+    "vue": "^3.5.46",
+    "vue-router": "^5.6.0",
     "vue-sonner": "^2.0.9",
-    "zod": "^4.4.3"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@nuxtjs/i18n": "^10.6.0",
-    "oxfmt": "^0.65.0",
-    "oxlint": "^1.80.0",
+    "@nuxtjs/i18n": "^10.7.0",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
     "typescript": "~6.0.3",
-    "vue-tsc": "^3.3.11"
-  }
+    "vue-tsc": "^3.3.14"
+  },
+  "packageManager": "pnpm@12.25.1+sha512.a6c677d7034d3d79af136f33db33cd6d4133d73fa565a06bd64a8f096d2537dd87a08d68e18ff377771ff51c18e2ec31be03b44670eb19e241890eae3aed016a"
 }

@@ -33,7 +33,7 @@ type QREncodeResult = {
 type QRDecodeImageData = {
   width: number;
   height: number;
-  data: Uint8Array | Uint8ClampedArray | number[];
+  data: Uint8Array | Uint8ClampedArray;
 };
 
 /**
